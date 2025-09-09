@@ -1,0 +1,59 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-image: url('https://yale-threesixty.transforms.svdcdn.com/production/European-AI-Weather-Forecast_ECMWF-HEADER.gif?w=1200&q=60&auto=format&fit=max&dm=1744642691&s=47a5dcc43d5a8601f7ad848a51576721');
+  background-position: center;
+  background-size: cover;
+}
+
+.weather-app {
+  background: rgb(19, 18, 18);
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 320px;
+}
+
+.weather-app h1 {
+  margin-bottom: 15px;
+  color:white;
+}
+
+.search-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.search-box button {
+  padding: 10px;
+  border: none;
+  background: #0072ff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.search-box button:hover {
+  background: #0056d6;
+}
+
+.weather-info {
+  font-size: 18px;
+  margin-top: 15px;
+  color:white;
+}
